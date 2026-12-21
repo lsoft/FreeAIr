@@ -28,6 +28,7 @@ namespace FreeAIr.SetupWizard.Catalog
             new KnownEndpoint("OpenRouter", "https://openrouter.ai/api/v1"),
             new KnownEndpoint("Yandex Cloud", "https://llm.api.cloud.yandex.net/v1"),
             new KnownEndpoint("airub", "https://api.airub.ru/v1"),
+            new KnownEndpoint("Hopscotch", "https://api.hopscotchlabs.ai/v1"),
             new KnownEndpoint("Anthropic", AnthropicEndpoint),
         };
 
